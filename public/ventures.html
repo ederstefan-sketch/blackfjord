@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<title>blackfjord.ventures – Ideen entwickeln, Vorhaben umsetzen</title>
-<meta name="description" content="blackfjord.ventures entwickelt Ideen, Vorhaben und bestehende Projekte weiter. Pakete ab 300 €, Projekt jetzt unverbindlich anfragen.">
-<link rel="canonical" href="https://blackfjord.at/ventures">
+<title>BLACKFJORD.VENTURES – Geschäftsideen entwickeln & Projekte voranbringen</title>
+<meta name="description" content="BLACKFJORD.VENTURES unterstützt dabei, Geschäftsideen zu entwickeln, Geschäftsmodelle zu strukturieren und Vorhaben weiterzubringen. Persönlich, klar und Schritt für Schritt.">
+<link rel="canonical" href="https://ventures.blackfjord.at/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_AT">
-<meta property="og:site_name" content="blackfjord GmbH">
-<meta property="og:title" content="blackfjord.ventures – Ideen entwickeln, Vorhaben umsetzen">
-<meta property="og:description" content="blackfjord.ventures entwickelt Ideen, Vorhaben und bestehende Projekte weiter. Pakete ab 300 €, Projekt jetzt unverbindlich anfragen.">
-<meta property="og:url" content="https://blackfjord.at/ventures">
+<meta property="og:site_name" content="BLACKFJORD.VENTURES">
+<meta property="og:title" content="BLACKFJORD.VENTURES – Ideen entwickeln, Vorhaben umsetzen">
+<meta property="og:description" content="Geschäftsideen entwickeln, Geschäftsmodelle strukturieren und Vorhaben weiterbringen.">
+<meta property="og:url" content="https://ventures.blackfjord.at/">
 <meta property="og:image" content="https://blackfjord.at/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/favicon.png">
@@ -21,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
 <style>
+/* Venture Voices */
 .venture-voices{padding:clamp(3.5rem,7vw,6rem) 0}
 .venture-voices .voices-heading{margin-bottom:clamp(1.75rem,3vw,2.6rem)}
 .venture-voices .voices-heading h2{margin:0 0 .45rem}
@@ -29,6 +30,41 @@
 .voices-grid p{margin:0;padding:.15rem clamp(.5rem,1.5vw,1.25rem) .25rem;color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.45rem,2.1vw,1.9rem);font-weight:400;font-style:italic;line-height:1.42;letter-spacing:.005em;text-wrap:pretty}
 .voices-grid p+p{border-left:1px solid var(--line)}
 @media(max-width:700px){.voices-grid{grid-template-columns:1fr;gap:1.5rem}.voices-grid p{padding:0;font-size:1.65rem}.voices-grid p+p{border-left:0;padding-top:1.35rem;border-top:1px solid var(--line)}}
+
+/* Gemeinsamer Abschluss: vorhandenes Kontaktformular links, interaktive Fragen rechts */
+.contact-faq-section{padding-top:0}
+.contact-faq-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.25rem,2.5vw,2rem);align-items:stretch}
+.contact-faq-grid>.panel,.contact-faq-grid>.faq-panel{min-width:0;margin:0;max-width:none;text-align:left}
+.contact-faq-grid>.panel{padding:clamp(1.5rem,3vw,2.5rem)}
+.contact-faq-grid>.panel>p{max-width:32rem;margin:0 0 1.5rem}
+.contact-faq-grid>.panel .form{max-width:none;margin:0}
+.contact-faq-grid>.panel .arten{justify-content:flex-start}
+.contact-faq-grid>.faq-panel{position:relative;overflow:hidden;border:1px solid rgba(76,144,240,.25);border-radius:2rem;padding:clamp(1.5rem,3vw,2.5rem);background:linear-gradient(135deg,#16223D 0%,#17161E 72%)}
+.contact-faq-grid>.faq-panel:after{content:"";position:absolute;right:-7rem;top:-8rem;width:22rem;height:22rem;background:radial-gradient(closest-side,rgba(76,144,240,.2),transparent);pointer-events:none}
+.faq-panel>*{position:relative;z-index:1}
+.faq-eyebrow{margin:0 0 .7rem;color:var(--blue-hi);font-size:.76rem;font-weight:650;letter-spacing:.13em;text-transform:uppercase}
+.faq-panel h2{font-size:clamp(1.65rem,2.8vw,2.35rem);line-height:1.08;margin:0 0 .55rem;max-width:14ch}
+.faq-panel .faq-intro{margin:0 0 1.5rem;color:var(--mute);font-size:.96rem}
+.faq-title-accent{color:var(--blue-hi)}
+.faq-number-nav{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.4rem;margin:0 0 1.25rem}
+.faq-number{display:grid;place-items:center;min-width:0;min-height:2.55rem;padding:.35rem .1rem;border:1px solid var(--line);border-radius:.65rem;background:rgba(10,10,15,.25);color:var(--mute);font:600 .82rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer;transition:background .2s ease,border-color .2s ease,color .2s ease}
+.faq-number:hover{border-color:var(--blue)}
+.faq-number[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#071022}
+.faq-answer-stage{min-height:13rem;padding:clamp(1.15rem,2.2vw,1.65rem);border:1px solid rgba(255,255,255,.07);border-radius:1.15rem;background:rgba(10,10,15,.28)}
+.faq-category{margin:0 0 .8rem;color:var(--blue-hi);font-size:.74rem;font-weight:650;letter-spacing:.12em;text-transform:uppercase}
+.faq-answer-stage h3{margin:0 0 .85rem;color:var(--ink);font-size:clamp(1.15rem,1.8vw,1.45rem);font-weight:600;line-height:1.25;letter-spacing:-.02em}
+.faq-answer-stage p{margin:0;color:#C4C8D2;font-size:.96rem;line-height:1.7}
+.faq-answer-stage [hidden]{display:none!important}
+.faq-controls{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.1rem}
+.faq-count{margin:0;color:var(--mute);font-size:.72rem;font-weight:600;letter-spacing:.1em}
+.faq-arrows{display:flex;gap:.5rem}
+.faq-arrow{display:grid;place-items:center;width:2.5rem;height:2.5rem;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink);font-size:1.15rem;cursor:pointer;transition:border-color .2s ease,background .2s ease}
+.faq-arrow:hover:not(:disabled){border-color:var(--blue);background:rgba(76,144,240,.1)}
+.faq-arrow:disabled{opacity:.3;cursor:not-allowed}
+.faq-number:focus-visible,.faq-arrow:focus-visible{outline:2px solid var(--blue-hi);outline-offset:3px}
+@media(max-width:850px){.contact-faq-grid{grid-template-columns:1fr}.contact-faq-grid>.panel,.contact-faq-grid>.faq-panel{border-radius:1.5rem}}
+@media(max-width:560px){.contact-faq-grid>.panel,.contact-faq-grid>.faq-panel{padding:1.35rem}.faq-number-nav{gap:.3rem}.faq-number{min-height:2.35rem}.faq-answer-stage{min-height:12rem}}
+@media(prefers-reduced-motion:reduce){.faq-number,.faq-arrow{transition:none}}
 </style>
 </head>
 <body>
@@ -103,29 +139,103 @@
   <section id="ablauf"><div class="wrap"><div class="head"><h2>Wie wir entwickeln</h2></div>
     <ol class="flow"><li>Idee</li><li>Entwicklung</li><li>Umsetzung</li><li>Weiterentwicklung</li></ol>
   </div></section>
-  <section id="anfrage-bereich" style="padding-top:0"><div class="wrap"><div class="panel v-panel">
-    <h2>Jetzt anfragen</h2><p>Schildern Sie kurz, worum es geht. Wir melden uns bei Ihnen.</p>
-    <div class="v-direct"><a class="ghost wa" href="https://wa.me/4369912065798?text=Hallo%20blackfjord%2C%20ich%20habe%20eine%20Anfrage%20zu%20ventures." target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.4A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c.3 2.6 2.4 5 5.2 6l1.3-1.4-1.9-1-.9.7c-.9-.4-1.7-1.2-2.1-2.1l.7-.9-1-1.9z"/></svg> WhatsApp</a></div>
-    <form class="form" id="anfrage" novalidate>
-      <input type="hidden" name="art" value="ventures">
-      <fieldset class="arten"><legend>Welches Paket interessiert Sie?</legend>
-        <label><input type="radio" name="paket" value="START"><span>Start</span></label>
-        <label><input type="radio" name="paket" value="BUILD"><span>Build</span></label>
-        <label><input type="radio" name="paket" value="GROW"><span>Grow</span></label>
-        <label><input type="radio" name="paket" value="FULL"><span>Full</span></label>
-        <label><input type="radio" name="paket" value="Noch offen" checked><span>Noch offen</span></label>
-      </fieldset>
-      <label class="f">Name<input type="text" name="name" autocomplete="name" maxlength="100" required></label>
-      <label class="f">E-Mail<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
-      <label class="f">Worum geht es?<textarea name="nachricht" rows="5" maxlength="3900" required></textarea></label>
-      <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-      <label class="consent"><input type="checkbox" name="consent" required><span>Ich habe die <a href="/datenschutz">Datenschutzerklärung</a> gelesen und bin damit einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage gespeichert werden.</span></label>
-      <button class="pill big" type="submit">Projekt starten</button><p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-    </form>
-  </div></div></section>
+
+  <section id="anfrage-bereich" class="contact-faq-section">
+    <div class="wrap">
+      <div class="contact-faq-grid">
+        <!-- Bestehender Kontaktbereich: Formular und Felder bleiben erhalten -->
+        <div class="panel v-panel">
+          <h2>Jetzt anfragen</h2>
+          <p>Schildern Sie kurz, worum es geht. Wir melden uns bei Ihnen.</p>
+          <div class="v-direct"><a class="ghost wa" href="https://wa.me/4369912065798?text=Hallo%20blackfjord%2C%20ich%20habe%20eine%20Anfrage%20zu%20ventures." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.4A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c.3 2.6 2.4 5 5.2 6l1.3-1.4-1.9-1-.9.7c-.9-.4-1.7-1.2-2.1-2.1l.7-.9-1-1.9z"/></svg> WhatsApp</a></div>
+          <form class="form" id="anfrage" novalidate>
+            <input type="hidden" name="art" value="ventures">
+            <fieldset class="arten"><legend>Welches Paket interessiert Sie?</legend>
+              <label><input type="radio" name="paket" value="START"><span>Start</span></label>
+              <label><input type="radio" name="paket" value="BUILD"><span>Build</span></label>
+              <label><input type="radio" name="paket" value="GROW"><span>Grow</span></label>
+              <label><input type="radio" name="paket" value="FULL"><span>Full</span></label>
+              <label><input type="radio" name="paket" value="Noch offen" checked><span>Noch offen</span></label>
+            </fieldset>
+            <label class="f">Name<input type="text" name="name" autocomplete="name" maxlength="100" required></label>
+            <label class="f">E-Mail<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
+            <label class="f">Worum geht es?<textarea name="nachricht" rows="5" maxlength="3900" required></textarea></label>
+            <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+            <label class="consent"><input type="checkbox" name="consent" required><span>Ich habe die <a href="/datenschutz">Datenschutzerklärung</a> gelesen und bin damit einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage gespeichert werden.</span></label>
+            <button class="pill big" type="submit">Projekt starten</button><p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <!-- Interaktive FAQ: Fragen und Antworten stehen vollständig im HTML -->
+        <aside class="faq-panel" aria-labelledby="faq-heading">
+          <p class="faq-eyebrow">Fragen & Antworten</p>
+          <h2 id="faq-heading">Good questions.<br><span class="faq-title-accent">Clear answers.</span></h2>
+          <p class="faq-intro">Einblicke in unsere Zusammenarbeit.</p>
+
+          <div class="faq-number-nav" role="group" aria-label="Frage auswählen">
+            <button class="faq-number" type="button" data-faq="0" aria-pressed="true" aria-label="Frage 1: Die Idee">01</button>
+            <button class="faq-number" type="button" data-faq="1" aria-pressed="false" aria-label="Frage 2: Die Zusammenarbeit">02</button>
+            <button class="faq-number" type="button" data-faq="2" aria-pressed="false" aria-label="Frage 3: Die Investition">03</button>
+            <button class="faq-number" type="button" data-faq="3" aria-pressed="false" aria-label="Frage 4: Die Zielgruppe">04</button>
+            <button class="faq-number" type="button" data-faq="4" aria-pressed="false" aria-label="Frage 5: Die Umsetzung">05</button>
+            <button class="faq-number" type="button" data-faq="5" aria-pressed="false" aria-label="Frage 6: Die Dauer">06</button>
+            <button class="faq-number" type="button" data-faq="6" aria-pressed="false" aria-label="Frage 7: Der Einstieg">07</button>
+          </div>
+
+          <div class="faq-answer-stage" id="faq-answer-stage" aria-live="polite" aria-atomic="true">
+            <div class="faq-answer" data-faq-panel="0">
+              <p class="faq-category">Die Idee</p>
+              <h3>Wie kann ich eine Geschäftsidee entwickeln?</h3>
+              <p>Eine Geschäftsidee muss am Anfang noch nicht vollständig ausgearbeitet sein. Wir helfen dabei, den Gedanken zu ordnen, Möglichkeiten zu prüfen und daraus ein konkretes Vorhaben mit nachvollziehbaren nächsten Schritten zu entwickeln.</p>
+            </div>
+            <div class="faq-answer" data-faq-panel="1" hidden>
+              <p class="faq-category">Die Zusammenarbeit</p>
+              <h3>Wie funktioniert die Zusammenarbeit mit BLACKFJORD.VENTURES?</h3>
+              <p>Wir starten mit einem persönlichen Gespräch und betrachten gemeinsam deine Ausgangssituation, deine Ziele und die Idee dahinter. Je nach Bedarf entwickeln wir daraus eine klare Struktur, einen passenden Fahrplan und die nächsten sinnvollen Schritte.</p>
+            </div>
+            <div class="faq-answer" data-faq-panel="2" hidden>
+              <p class="faq-category">Die Investition</p>
+              <h3>Was kostet die Entwicklung einer Geschäftsidee?</h3>
+              <p>Der Einstieg mit dem START-Paket kostet 300 € netto zuzüglich Umsatzsteuer. BUILD kostet 1.000 € netto zuzüglich Umsatzsteuer. GROW und FULL werden abhängig vom Vorhaben und dem vereinbarten Umfang kalkuliert.</p>
+            </div>
+            <div class="faq-answer" data-faq-panel="3" hidden>
+              <p class="faq-category">Die Zielgruppe</p>
+              <h3>Für wen ist BLACKFJORD.VENTURES gedacht?</h3>
+              <p>Das Angebot richtet sich an Menschen, Gründerinnen und Gründer sowie Unternehmen, die eine Geschäftsidee prüfen, ein Geschäftsmodell weiterentwickeln oder ein konkretes Vorhaben voranbringen möchten.</p>
+            </div>
+            <div class="faq-answer" data-faq-panel="4" hidden>
+              <p class="faq-category">Die Umsetzung</p>
+              <h3>Unterstützt BLACKFJORD auch bei der Umsetzung eines Vorhabens?</h3>
+              <p>Wir konzentrieren uns auf die Entwicklung, Strukturierung und Vorbereitung konkreter Schritte. Welche Aufgaben wir im jeweiligen Projekt übernehmen und welche Leistungen extern umgesetzt werden, wird vorab gemeinsam und klar vereinbart.</p>
+            </div>
+            <div class="faq-answer" data-faq-panel="5" hidden>
+              <p class="faq-category">Die Dauer</p>
+              <h3>Wie lange dauert die Entwicklung eines Geschäftsmodells?</h3>
+              <p>Das hängt von der Ausgangssituation und dem Umfang des Vorhabens ab. Eine erste Orientierung kann bereits in einem Gespräch entstehen. Größere Projekte werden in überschaubare Schritte aufgeteilt und individuell vereinbart.</p>
+            </div>
+            <div class="faq-answer" data-faq-panel="6" hidden>
+              <p class="faq-category">Der Einstieg</p>
+              <h3>Wie kann ich ein erstes Gespräch vereinbaren?</h3>
+              <p>Du kannst direkt über die Terminbuchung bei START oder BUILD einen Gesprächstermin auswählen oder das Kontaktformular auf dieser Seite nutzen. Beschreibe kurz dein Vorhaben – wir melden uns anschließend bei dir.</p>
+            </div>
+          </div>
+
+          <div class="faq-controls">
+            <p class="faq-count" id="faq-count">FRAGE 1 / 7</p>
+            <div class="faq-arrows">
+              <button class="faq-arrow" type="button" id="faq-prev" aria-label="Vorherige Frage" disabled>←</button>
+              <button class="faq-arrow" type="button" id="faq-next" aria-label="Nächste Frage">→</button>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap"><span>© 2026 blackfjord GmbH</span><span><a href="/impressum">Impressum</a><a href="/agb">AGB</a><a href="/datenschutz">Datenschutz</a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 blackfjord GmbH</span><span><a href="https://facebook.com/blackfjord.ventures" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/blackfjord.ventures/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="/impressum">Impressum</a><a href="/agb">AGB</a><a href="/datenschutz">Datenschutz</a></span></div></footer>
+
 <script>
 (function(){
   var btn=document.getElementById("burger"),menu=document.getElementById("menu");
@@ -142,6 +252,28 @@
 Cal("init","start",{origin:"https://app.cal.com"});Cal("init","build",{origin:"https://app.cal.com"});
 Cal.config=Cal.config||{};Cal.config.forwardQueryParams=true;
 Cal.ns.start("ui",{hideEventTypeDetails:false,layout:"month_view"});Cal.ns.build("ui",{hideEventTypeDetails:false,layout:"month_view"});
+</script>
+<script>
+(function(){
+  var buttons=Array.from(document.querySelectorAll(".faq-number"));
+  var panels=Array.from(document.querySelectorAll("[data-faq-panel]"));
+  var count=document.getElementById("faq-count");
+  var prev=document.getElementById("faq-prev");
+  var next=document.getElementById("faq-next");
+  if(!buttons.length||!panels.length||!count||!prev||!next)return;
+  var active=0;
+  function show(index){
+    active=Math.max(0,Math.min(buttons.length-1,index));
+    buttons.forEach(function(button,i){button.setAttribute("aria-pressed",i===active?"true":"false");});
+    panels.forEach(function(panel,i){panel.hidden=i!==active;});
+    count.textContent="FRAGE "+(active+1)+" / "+buttons.length;
+    prev.disabled=active===0;next.disabled=active===buttons.length-1;
+  }
+  buttons.forEach(function(button){button.addEventListener("click",function(){show(Number(button.dataset.faq));});});
+  prev.addEventListener("click",function(){show(active-1);});
+  next.addEventListener("click",function(){show(active+1);});
+  show(0);
+})();
 </script>
 <script>
 (async function(){
