@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+body{margin:0;background:#111;color:#eee;font:16px/1.7 Arial,sans-serif}
+header,main,footer{max-width:900px;margin:auto;padding:28px 22px}
+header{border-bottom:1px solid #333}
+.logo{font-weight:900;letter-spacing:3px;font-size:21px}
+.logo span{color:#d33}
+h1,h2,h3{line-height:1.2}
+h1{font-size:clamp(34px,7vw,58px);text-transform:uppercase;margin:55px 0 25px}
+h2{font-size:23px;margin-top:38px}
+p,li{color:#c9c9c9}
+a{color:#fff;text-decoration:underline;text-decoration-color:#d33;text-underline-offset:4px}
+nav{display:flex;flex-wrap:wrap;gap:18px;margin-top:20px}
+footer{border-top:1px solid #333;margin-top:60px;color:#999;font-size:13px}
+footer a{margin-right:15px}
+small,.note{color:#999}
